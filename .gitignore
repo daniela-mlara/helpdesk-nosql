@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configurações e credenciais
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+.vscode/
+
+# Dados e arquivos locais
+*.csv
+*.bson
+*.log
+dump/
+backups/
+.DS_Store
+Thumbs.db
